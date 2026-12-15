@@ -8,12 +8,23 @@ file's own icons embedded.
 
 ## Run it
 
-Open `index.html` in any browser. Single self-contained file
-(HTML/CSS/JS), no build step. On phones it goes full-bleed (no fake
-device frame/status bar), respects safe areas, and the choice tiles
-stretch/shrink to fit the screen height instead of scrolling.
+With the Express server in this repo:
 
-## Done: onboarding flow (8 screens, as framed in Figma)
+```bash
+npm install
+npm start        # http://localhost:3000 (or $PORT)
+```
+
+Or open `index.html` directly in any browser — it's a single
+self-contained file (HTML/CSS/JS), no build step. On phones it goes
+full-bleed (no fake device frame/status bar), respects safe areas, and
+the choice tiles stretch/shrink to fit the screen height instead of
+scrolling.
+
+## Done: welcome + onboarding flow (8 screens, as framed in Figma)
+
+A welcome screen (mascot + hero illustration, "Get started") leads
+into the 8 onboarding screens, each with its own spot illustration:
 
 1. What's your gender?
 2. Your physical stats (age / height / current weight)
@@ -45,3 +56,10 @@ Note: the Figma MCP Starter-plan call limit was reached on 2026-12-15
 while reading frames; further design-context reads may need the limit
 to reset or a plan upgrade. Frame metadata already saved locally
 (`metadata.xml`) covers screen inventory and copy.
+
+## Illustrations
+Custom Trackeat illustrations (plate mascot, welcome hero, and a spot
+illustration for every onboarding step) are embedded in `index.html`
+as transparent WebP data URIs, so the page stays self-contained.
+Processed files live in `assets/illustrations/`; the full
+illustration list and prompts are in `illustrations.md`.
