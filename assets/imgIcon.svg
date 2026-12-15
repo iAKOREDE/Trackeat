@@ -1,0 +1,6 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="9.6" height="9.6" viewBox="0 0 9.6 9.6" fill="none" xmlns="http://www.w3.org/2000/svg">
+<mask id="stroke0_0_67" fill="white">
+<path d="M6.24 3.36L4.8 0L3.36 3.36L0 4.8L3.36 6.24L4.8 9.6L6.24 6.24L9.6 4.8L6.24 3.36Z"/>
+</mask>
+<path id="Icon" d="M4.8 0L6.24 3.36L9.6 4.8L6.24 6.24L4.8 9.6L3.36 6.24L0 4.8L3.36 3.36L4.8 0Z" stroke-width="1.36" stroke-linecap="round" stroke="#54811D" mask="url(#stroke0_0_67)"/>
+</svg>
